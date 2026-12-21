@@ -41,3 +41,12 @@ Ammar Abdel Fattah (عمار عبد الفتاح) — AI Engineer
 
 ## License
 MIT - see LICENSE.
+
+
+## 📸 Project Snapshot
+
+![Translation Memory Platform project cover](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=160&section=header&text=Translation%20Memory%20Platform&fontSize=38&fontColor=ffffff&animation=fadeIn)
+
+![Translation Memory Platform repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=translation-memory-platform&theme=tokyonight&hide_border=true)
+
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
