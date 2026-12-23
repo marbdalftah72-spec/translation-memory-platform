@@ -8,7 +8,7 @@ to SQLite or JSON. Includes a CLI and an API-like facade.
 
 ## Quick start
 ```bash
-cd project42-translation-memory-platform
+cd translation-memory-platform
 PYTHONPATH=src python3 -m translation_memory.cli --help
 PYTHONPATH=src python3 -m translation_memory.cli demo
 PYTHONPATH=src python3 -m unittest discover -s tests -v
